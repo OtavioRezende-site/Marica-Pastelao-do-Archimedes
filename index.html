@@ -498,4 +498,18 @@ footer{padding-bottom:120px!important}
  .hero-grid>.fx-hero-photo{margin-top:8px}
 }
 </style><!--fx2-end-->
-</body></html>
+<style id="fx3-fix-pastelao">
+/* fx3: hero sem circulo cinza, foto inteira na proporcao real 1200x630, card sem sobrepor titulo */
+.visual{min-height:0!important}
+.orbit{display:none!important}
+.plate{width:min(540px,92vw)!important;aspect-ratio:1200/630!important;border-radius:28px!important;background:#14100a!important;overflow:hidden!important;animation:none!important;box-shadow:0 34px 80px rgba(0,0,0,.42)!important}
+.plate img.px-hero-img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;display:block!important;padding:0!important}
+.plate .px-hero-tag{left:12px!important;bottom:12px!important}
+.item{grid-template-columns:184px minmax(0,1fr) auto!important;column-gap:18px!important}
+.item .ph,.item .thumb{flex:0 0 184px!important;width:184px!important;height:138px!important;max-width:184px!important}
+@media(max-width:820px){
+ .item{grid-template-columns:108px minmax(0,1fr)!important;column-gap:16px!important}
+ .item .ph,.item .thumb{flex:0 0 108px!important;width:108px!important;height:81px!important;max-width:108px!important}
+ .item .buy{grid-column:2!important}
+}
+</style></body></html>
